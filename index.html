@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rubik Agency | روبيك</title>
+
+  <!-- Bootstrap (switchable RTL/LTR) -->
+  <link id="bootstrapCss"
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top nav-glass">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <img src="logo.png" alt="Rubik" class="brand-logo">
+        <span class="fw-bold">Rubik</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#services" data-i18n="nav.services"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#work" data-i18n="nav.work"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#process" data-i18n="nav.process"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact"></a></li>
+        </ul>
+
+        <div class="d-flex gap-2">
+          <a class="btn btn-rubik btn-sm" href="#contact">
+            <span data-i18n="nav.cta"></span>
+            <i class="bi bi-arrow-left-short ms-1 rtl-flip"></i>
+          </a>
+
+          <button id="themeBtn" class="btn btn-outline-light btn-sm" type="button">
+            <i class="bi bi-moon"></i>
+            <span class="ms-1" id="themeLabel">Dark</span>
+          </button>
+
+          <button id="langBtn" class="btn btn-outline-light btn-sm" type="button">
+            <i class="bi bi-translate"></i>
+            <span class="ms-1" id="langLabel">EN</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="badge-rubik mb-3">
+            <span data-i18n="hero.badge"></span>
+          </div>
+
+          <h1 class="display-5 fw-800 lh-sm mb-3" data-i18n="hero.title"></h1>
+          <p class="lead opacity-75 mb-4" data-i18n="hero.subtitle"></p>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#contact" class="btn btn-rubik btn-lg">
+              <span data-i18n="hero.primary"></span>
+              <i class="bi bi-arrow-left-short ms-1 rtl-flip"></i>
+            </a>
+            <a href="#work" class="btn btn-outline-light btn-lg">
+              <span data-i18n="hero.secondary"></span>
+            </a>
+          </div>
+
+          <div class="row g-3 mt-4">
+            <div class="col-4">
+              <div class="stat">
+                <div class="stat-num" data-count="7">0</div>
+                <div class="stat-label" data-i18n="stats.years"></div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat">
+                <div class="stat-num" data-count="120">0</div>
+                <div class="stat-label" data-i18n="stats.projects"></div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat">
+                <div class="stat-num" data-count="35">0</div>
+                <div class="stat-label" data-i18n="stats.clients"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 d-flex flex-wrap gap-3 opacity-75 small">
+            <span><i class="bi bi-check2-circle text-rubik me-1"></i><span data-i18n="hero.point1"></span></span>
+            <span><i class="bi bi-check2-circle text-rubik me-1"></i><span data-i18n="hero.point2"></span></span>
+            <span><i class="bi bi-check2-circle text-rubik me-1"></i><span data-i18n="hero.point3"></span></span>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="hero-card p-4 p-lg-5 reveal">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-bubble"><i class="bi bi-megaphone"></i></div>
+              <div>
+                <div class="fw-bold" data-i18n="heroCard.m1.title"></div>
+                <small class="opacity-75" data-i18n="heroCard.m1.desc"></small>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-bubble"><i class="bi bi-palette2"></i></div>
+              <div>
+                <div class="fw-bold" data-i18n="heroCard.m2.title"></div>
+                <small class="opacity-75" data-i18n="heroCard.m2.desc"></small>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+              <div class="icon-bubble"><i class="bi bi-code-slash"></i></div>
+              <div>
+                <div class="fw-bold" data-i18n="heroCard.m3.title"></div>
+                <small class="opacity-75" data-i18n="heroCard.m3.desc"></small>
+              </div>
+            </div>
+
+            <hr class="my-4 opacity-25">
+
+            <!-- Quick form -> WhatsApp redirect -->
+            <form id="quickForm" class="row g-2">
+              <div class="col-12">
+                <input required name="name" class="form-control form-control-lg" data-i18n-ph="forms.namePh" />
+              </div>
+              <div class="col-12">
+                <input required name="phone" class="form-control form-control-lg" data-i18n-ph="forms.phonePh" />
+              </div>
+              <div class="col-12">
+                <button class="btn btn-rubik btn-lg w-100" type="submit">
+                  <span data-i18n="forms.quickBtn"></span>
+                </button>
+              </div>
+              <div class="col-12">
+                <small id="quickMsg" class="d-block mt-1"></small>
+              </div>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICES -->
+  <section id="services" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-800" data-i18n="services.title"></h2>
+        <p class="opacity-75" data-i18n="services.subtitle"></p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card soft-card h-100 reveal">
+            <div class="card-body p-4">
+              <div class="service-icon"><i class="bi bi-graph-up-arrow"></i></div>
+              <h5 class="fw-bold mt-3" data-i18n="services.s1.title"></h5>
+              <ul class="mt-3 mb-0 opacity-75">
+                <li data-i18n="services.s1.p1"></li>
+                <li data-i18n="services.s1.p2"></li>
+                <li data-i18n="services.s1.p3"></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card soft-card h-100 reveal">
+            <div class="card-body p-4">
+              <div class="service-icon"><i class="bi bi-brush"></i></div>
+              <h5 class="fw-bold mt-3" data-i18n="services.s2.title"></h5>
+              <ul class="mt-3 mb-0 opacity-75">
+                <li data-i18n="services.s2.p1"></li>
+                <li data-i18n="services.s2.p2"></li>
+                <li data-i18n="services.s2.p3"></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card soft-card h-100 reveal">
+            <div class="card-body p-4">
+              <div class="service-icon"><i class="bi bi-laptop"></i></div>
+              <h5 class="fw-bold mt-3" data-i18n="services.s3.title"></h5>
+              <ul class="mt-3 mb-0 opacity-75">
+                <li data-i18n="services.s3.p1"></li>
+                <li data-i18n="services.s3.p2"></li>
+                <li data-i18n="services.s3.p3"></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5 text-center">
+        <a class="btn btn-outline-light btn-lg" href="#contact">
+          <span data-i18n="services.cta"></span>
+          <i class="bi bi-telephone ms-1 rtl-flip"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS / RESULTS -->
+<section id="results" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-800" data-i18n="results.title"></h2>
+      <p class="opacity-75" data-i18n="results.subtitle"></p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-6 col-lg-3">
+        <div class="card soft-card h-100 reveal">
+          <div class="card-body p-4 text-center">
+            <div class="result-icon mb-3"><i class="bi bi-award"></i></div>
+            <div class="result-num" data-count="7">0</div>
+            <div class="opacity-75" data-i18n="results.r1"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <div class="card soft-card h-100 reveal">
+          <div class="card-body p-4 text-center">
+            <div class="result-icon mb-3"><i class="bi bi-briefcase"></i></div>
+            <div class="result-num" data-count="120">0</div>
+            <div class="opacity-75" data-i18n="results.r2"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <div class="card soft-card h-100 reveal">
+          <div class="card-body p-4 text-center">
+            <div class="result-icon mb-3"><i class="bi bi-people"></i></div>
+            <div class="result-num" data-count="35">0</div>
+            <div class="opacity-75" data-i18n="results.r3"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <div class="card soft-card h-100 reveal">
+          <div class="card-body p-4 text-center">
+            <div class="result-icon mb-3"><i class="bi bi-lightning-charge"></i></div>
+            <div class="result-num" data-count="24">0</div>
+            <div class="opacity-75" data-i18n="results.r4"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- WORK -->
+  <section id="work" class="section-pad bg-soft">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-4">
+        <div>
+          <h2 class="fw-800 mb-1" data-i18n="work.title"></h2>
+          <p class="opacity-75 mb-0" data-i18n="work.subtitle"></p>
+        </div>
+
+        <div class="d-flex gap-2">
+          <a class="btn btn-outline-light btn-sm" target="_blank"
+             href="https://www.behance.net/gallery/222085479/Brand-Rubik-Agency">
+            Behance • Brand
+          </a>
+          <a class="btn btn-outline-light btn-sm" target="_blank"
+             href="https://www.behance.net/gallery/239558967/Rubik-Company-Profile">
+            Behance • Profile
+          </a>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card soft-card h-100 overflow-hidden reveal">
+            <div class="thumb t1"></div>
+            <div class="card-body p-4">
+              <h6 class="fw-bold mb-1" data-i18n="work.c1.title"></h6>
+              <small class="opacity-75" data-i18n="work.c1.desc"></small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card soft-card h-100 overflow-hidden reveal">
+            <div class="thumb t2"></div>
+            <div class="card-body p-4">
+              <h6 class="fw-bold mb-1" data-i18n="work.c2.title"></h6>
+              <small class="opacity-75" data-i18n="work.c2.desc"></small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card soft-card h-100 overflow-hidden reveal">
+            <div class="thumb t3"></div>
+            <div class="card-body p-4">
+              <h6 class="fw-bold mb-1" data-i18n="work.c3.title"></h6>
+              <small class="opacity-75" data-i18n="work.c3.desc"></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-800" data-i18n="process.title"></h2>
+        <p class="opacity-75" data-i18n="process.subtitle"></p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card reveal">
+            <div class="step-num">01</div>
+            <div class="fw-bold" data-i18n="process.p1.title"></div>
+            <div class="opacity-75 small mt-1" data-i18n="process.p1.desc"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card reveal">
+            <div class="step-num">02</div>
+            <div class="fw-bold" data-i18n="process.p2.title"></div>
+            <div class="opacity-75 small mt-1" data-i18n="process.p2.desc"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card reveal">
+            <div class="step-num">03</div>
+            <div class="fw-bold" data-i18n="process.p3.title"></div>
+            <div class="opacity-75 small mt-1" data-i18n="process.p3.desc"></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card reveal">
+            <div class="step-num">04</div>
+            <div class="fw-bold" data-i18n="process.p4.title"></div>
+            <div class="opacity-75 small mt-1" data-i18n="process.p4.desc"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-pad bg-soft">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="contact-box h-100 p-4 p-lg-5 reveal d-flex flex-column">
+            <div>
+              <h2 class="fw-800 mb-2" data-i18n="contact.title"></h2>
+              <p class="opacity-75 mb-4" data-i18n="contact.subtitle"></p>
+
+              <div class="d-flex gap-3 align-items-center mb-3">
+                <div class="icon-bubble"><i class="bi bi-whatsapp"></i></div>
+                <div>
+                  <div class="fw-bold" data-i18n="contact.whatsapp"></div>
+                  <small class="opacity-75">
+                    <a class="link-light link-underline-opacity-0" target="_blank"
+                       href="https://wa.me/970599094331?text=Hello%20Rubik%20Agency%20-%20I%20need%20a%20quote">
+                      +970 599 094 331
+                    </a>
+                  </small>
+                </div>
+              </div>
+
+              <div class="d-flex gap-3 align-items-center mb-3">
+                <div class="icon-bubble"><i class="bi bi-envelope"></i></div>
+                <div>
+                  <div class="fw-bold" data-i18n="contact.email"></div>
+                  <small class="opacity-75">
+                    <a class="link-light link-underline-opacity-0" href="mailto:Info@rubikagencey.com">
+                      Info@rubikagencey.com
+                    </a>
+                  </small>
+                </div>
+              </div>
+
+              <div class="d-flex gap-3 align-items-center mb-4">
+                <div class="icon-bubble"><i class="bi bi-geo-alt"></i></div>
+                <div>
+                  <div class="fw-bold" data-i18n="contact.location"></div>
+                  <small class="opacity-75" data-i18n="contact.locationValue"></small>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-auto pt-4" style="min-height: 300px;">
+              <img src="contact us.jpeg" alt="Contact Us" class="img-fluid rounded" style="width: 100%; height: 100%; border-radius: 12px; object-fit: cover;">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card soft-card h-100 reveal">
+            <div class="card-body p-4 p-lg-5">
+              <!-- Contact form -> WhatsApp redirect -->
+              <form id="contactForm" class="row g-3" novalidate>
+                <div class="col-md-6">
+                  <label class="form-label" data-i18n="forms.name"></label>
+                  <input name="name" required class="form-control form-control-lg" data-i18n-ph="forms.namePh" />
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label" data-i18n="forms.phone"></label>
+                  <input name="phone" required class="form-control form-control-lg" data-i18n-ph="forms.phonePh" />
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label" data-i18n="forms.email"></label>
+                  <input name="email" type="email" class="form-control form-control-lg" data-i18n-ph="forms.emailPh" />
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label" data-i18n="forms.service"></label>
+                  <select name="service" class="form-select form-select-lg" required>
+                    <option value="" selected disabled data-i18n="forms.servicePick"></option>
+                    <option data-i18n="forms.s1"></option>
+                    <option data-i18n="forms.s2"></option>
+                    <option data-i18n="forms.s3"></option>
+                    <option data-i18n="forms.s4"></option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label" data-i18n="forms.message"></label>
+                  <textarea name="message" class="form-control form-control-lg" rows="4" data-i18n-ph="forms.messagePh"></textarea>
+                </div>
+
+                <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+                  <button class="btn btn-rubik btn-lg" type="submit">
+                    <span data-i18n="forms.send"></span>
+                  </button>
+                  <small id="formMsg" class="opacity-75"></small>
+                </div>
+              </form>
+
+              <hr class="my-4 opacity-25">
+
+              <div class="d-flex flex-wrap gap-2">
+                <a id="waBtn" class="btn btn-outline-light" target="_blank"
+                   href="https://wa.me/970599094331?text=Hello%20Rubik%20Agency%20-%20I%20need%20a%20quote">
+                  <span data-i18n="contact.waBtn"></span>
+                  <i class="bi bi-whatsapp ms-1 rtl-flip"></i>
+                </a>
+
+                <a class="btn btn-outline-light" href="#home">
+                  <span data-i18n="contact.top"></span>
+                  <i class="bi bi-arrow-up ms-1 rtl-flip"></i>
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 border-top border-opacity-10">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <small class="opacity-75">© <span id="year"></span> Rubik Agency</small>
+
+      <div class="d-flex gap-3">
+        <a class="link-light link-underline-opacity-0" href="#"><i class="bi bi-instagram"></i></a>
+        <a class="link-light link-underline-opacity-0" href="#"><i class="bi bi-facebook"></i></a>
+        <a class="link-light link-underline-opacity-0" target="_blank"
+           href="https://www.behance.net/gallery/222085479/Brand-Rubik-Agency"><i class="bi bi-behance"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
